@@ -1,0 +1,46 @@
+# Table of contents
+
+* [Overview](content/overview.md)
+
+## Governance approaches
+
+* [Voting power approaches compared](content/approaches/voting-power-approaches/README.md)
+  * [How voting power approaches are scored](content/approaches/voting-power-approaches/voting-power-factors-for-consideration.md)
+  * [One person one vote](content/approaches/voting-power-approaches/one-person-one-vote.md)
+  * [Wealth-based](content/approaches/voting-power-approaches/wealth-based.md)
+  * [Locked wealth-based](content/approaches/voting-power-approaches/locked-wealth-based.md)
+  * [Ecosystem contributions](content/approaches/voting-power-approaches/ecosystem-contributions.md)
+  * [Financial contributions](content/approaches/voting-power-approaches/financial-contributions.md)
+  * [Tax contributions](content/approaches/voting-power-approaches/tax-contributions.md)
+* [Voting approaches compared](content/approaches/voting-approaches/README.md)
+  * [How voting approaches are scored](content/approaches/voting-approaches/voting-factors-for-consideration.md)
+  * [Plurality voting](content/approaches/voting-approaches/plurality-voting.md)
+  * [Majority voting](content/approaches/voting-approaches/majority-voting.md)
+  * [Proportional voting](content/approaches/voting-approaches/proportional-voting.md)
+  * [Preference voting](content/approaches/voting-approaches/preference-voting.md)
+  * [Score voting](content/approaches/voting-approaches/score-voting.md)
+* [Designing score voting](content/approaches/score-voting-approaches/README.md)
+  * [Points allocation approaches compared](content/approaches/score-voting-approaches/points-allocation-approaches/README.md)
+    * [How points allocation approaches are scored](content/approaches/score-voting-approaches/points-allocation-approaches/points-allocation-factors-for-consideration.md)
+    * [Points per decision based on voting power](content/approaches/score-voting-approaches/points-allocation-approaches/voting-power-per-decision.md)
+    * [Points per decision based on number of proposals](content/approaches/score-voting-approaches/points-allocation-approaches/number-of-proposals-multiple-points-per-decision.md)
+    * [One point per available position](content/approaches/score-voting-approaches/points-allocation-approaches/available-positions-single-points-per-decision.md)
+    * [Multiple points per available position](content/approaches/score-voting-approaches/points-allocation-approaches/available-positions-multiple-points-per-decision.md)
+    * [Multiple points per decision](content/approaches/score-voting-approaches/points-allocation-approaches/multiple-points-per-decision.md)
+    * [Multiple points per proposal](content/approaches/score-voting-approaches/points-allocation-approaches/multiple-points-per-proposal.md)
+    * [Maximum points allocation approaches compared](content/approaches/score-voting-approaches/points-allocation-approaches/maximum-points-allocation-approaches/README.md)
+      * [How maximum points allocation approaches are scored](content/approaches/score-voting-approaches/points-allocation-approaches/maximum-points-allocation-approaches/maximum-proposal-allocation-factors-for-consideration.md)
+      * [No maximum allocation](content/approaches/score-voting-approaches/points-allocation-approaches/maximum-points-allocation-approaches/no-maximum-allocation.md)
+      * [Quadratic allocation](content/approaches/score-voting-approaches/points-allocation-approaches/maximum-points-allocation-approaches/quadratic-allocation.md)
+      * [Fixed maximum allocation](content/approaches/score-voting-approaches/points-allocation-approaches/maximum-points-allocation-approaches/fixed-maximum-allocation.md)
+    * [Single point per proposal](content/approaches/score-voting-approaches/points-allocation-approaches/single-point-per-proposal.md)
+  * [How common score voting systems are built](content/approaches/score-voting-approaches/applying-the-score-voting-examples-to-these-approaches.md)
+  * [Ideas for improving score voting](content/approaches/score-voting-approaches/voting-approach-improvement-ideas.md)
+  * [Expressive approval voting with decision disapprovals](content/approaches/score-voting-approaches/expressive-approval-voting-with-decision-disapprovals.md)
+* [Designing voting delegation](content/approaches/voting-delegation.md)
+
+## 🔗 Related topics
+
+* [Treasuries](https://docs.web3treasuries.org/)
+* [Income](https://income.web3treasuries.org/)
+* [Funding](https://funding.web3treasuries.org/)

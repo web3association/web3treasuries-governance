@@ -1,0 +1,80 @@
+{
+  "fragments": {
+    "Governance approaches": "approaches",
+    "🔗 Related topics": "link"
+  },
+  "images": {
+    "score-voting.png": {
+      "width": 150,
+      "left": true
+    },
+    "plurality-voting.png": {
+      "width": 150,
+      "left": true
+    },
+    "proportional-voting.png": {
+      "width": 150,
+      "left": true
+    },
+    "preference-voting.png": {
+      "width": 150,
+      "left": true
+    },
+    "majority-voting.png": {
+      "width": 150,
+      "left": true
+    },
+    "approval-disapproval-options.png": {
+      "width": 563,
+      "left": true
+    },
+    "approval-disapproval-confidence-variant-options.png": {
+      "width": 563,
+      "left": true
+    },
+    "points-per-decision.png": {
+      "width": 80,
+      "left": true
+    },
+    "points-per-proposal.png": {
+      "width": 80,
+      "left": true
+    },
+    "maximum-points-none.png": {
+      "width": 80,
+      "left": true
+    },
+    "maximum-points-fixed.png": {
+      "width": 80,
+      "left": true
+    },
+    "maximum-points-quadratic.png": {
+      "width": 80,
+      "left": true
+    },
+    "voting-power-ecosystem-contributions.png": {
+      "width": 150,
+      "left": true
+    },
+    "voting-power-wealth-based.png": {
+      "width": 150,
+      "left": true
+    },
+    "voting-power-one-person-one-vote.png": {
+      "width": 150,
+      "left": true
+    },
+    "voting-power-tax-contributions.png": {
+      "width": 150,
+      "left": true
+    },
+    "voting-power-locked-wealth-based.png": {
+      "width": 150,
+      "left": true
+    },
+    "voting-power-financial-contributions.png": {
+      "width": 150,
+      "left": true
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Governance",
+  "favicon": "/favicon.png",
+  "colors": {
+    "primary": "#765097",
+    "light": "#765097",
+    "dark": "#765097"
+  },
+  "appearance": {
+    "default": "dark"
+  },
+  "navigation": {},
+  "redirects": [
+    {
+      "source": "/related-resources/funding",
+      "destination": "/related-topics/funding"
+    },
+    {
+      "source": "/related-resources/income",
+      "destination": "/related-topics/income"
+    },
+    {
+      "source": "/related-resources/treasuries",
+      "destination": "/related-topics/treasuries"
+    }
+  ]
+}
