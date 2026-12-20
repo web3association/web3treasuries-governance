@@ -1,0 +1,46 @@
+# Table of contents
+
+* [Overview](README.md)
+
+## Governance approaches <a href="#approaches" id="approaches"></a>
+
+* [Voting power approaches compared](approaches/voting-power-approaches/README.md)
+  * [How voting power approaches are scored](approaches/voting-power-approaches/voting-power-factors-for-consideration.md)
+  * [One person one vote](approaches/voting-power-approaches/one-person-one-vote.md)
+  * [Wealth-based](approaches/voting-power-approaches/wealth-based.md)
+  * [Locked wealth-based](approaches/voting-power-approaches/locked-wealth-based.md)
+  * [Ecosystem contributions](approaches/voting-power-approaches/ecosystem-contributions.md)
+  * [Financial contributions](approaches/voting-power-approaches/financial-contributions.md)
+  * [Tax contributions](approaches/voting-power-approaches/tax-contributions.md)
+* [Voting approaches compared](approaches/voting-approaches/README.md)
+  * [How voting approaches are scored](approaches/voting-approaches/voting-factors-for-consideration.md)
+  * [Plurality voting](approaches/voting-approaches/plurality-voting.md)
+  * [Majority voting](approaches/voting-approaches/majority-voting.md)
+  * [Proportional voting](approaches/voting-approaches/proportional-voting.md)
+  * [Preference voting](approaches/voting-approaches/preference-voting.md)
+  * [Score voting](approaches/voting-approaches/score-voting.md)
+* [Designing score voting](approaches/score-voting-approaches/README.md)
+  * [Points allocation approaches compared](approaches/score-voting-approaches/points-allocation-approaches/README.md)
+    * [How points allocation approaches are scored](approaches/score-voting-approaches/points-allocation-approaches/points-allocation-factors-for-consideration.md)
+    * [Points per decision based on voting power](approaches/score-voting-approaches/points-allocation-approaches/voting-power-per-decision.md)
+    * [Points per decision based on number of proposals](approaches/score-voting-approaches/points-allocation-approaches/number-of-proposals-multiple-points-per-decision.md)
+    * [One point per available position](approaches/score-voting-approaches/points-allocation-approaches/available-positions-single-points-per-decision.md)
+    * [Multiple points per available position](approaches/score-voting-approaches/points-allocation-approaches/available-positions-multiple-points-per-decision.md)
+    * [Multiple points per decision](approaches/score-voting-approaches/points-allocation-approaches/multiple-points-per-decision.md)
+    * [Multiple points per proposal](approaches/score-voting-approaches/points-allocation-approaches/multiple-points-per-proposal.md)
+    * [Maximum points allocation approaches compared](approaches/score-voting-approaches/points-allocation-approaches/maximum-points-allocation-approaches/README.md)
+      * [How maximum points allocation approaches are scored](approaches/score-voting-approaches/points-allocation-approaches/maximum-points-allocation-approaches/maximum-proposal-allocation-factors-for-consideration.md)
+      * [No maximum allocation](approaches/score-voting-approaches/points-allocation-approaches/maximum-points-allocation-approaches/no-maximum-allocation.md)
+      * [Quadratic allocation](approaches/score-voting-approaches/points-allocation-approaches/maximum-points-allocation-approaches/quadratic-allocation.md)
+      * [Fixed maximum allocation](approaches/score-voting-approaches/points-allocation-approaches/maximum-points-allocation-approaches/fixed-maximum-allocation.md)
+    * [Single point per proposal](approaches/score-voting-approaches/points-allocation-approaches/single-point-per-proposal.md)
+  * [How common score voting systems are built](approaches/score-voting-approaches/applying-the-score-voting-examples-to-these-approaches.md)
+  * [Ideas for improving score voting](approaches/score-voting-approaches/voting-approach-improvement-ideas.md)
+  * [Expressive approval voting with decision disapprovals](approaches/score-voting-approaches/expressive-approval-voting-with-decision-disapprovals.md)
+* [Designing voting delegation](approaches/voting-delegation.md)
+
+## 🔗 Related topics <a href="#link" id="link"></a>
+
+* [Treasuries](https://docs.web3treasuries.org/)
+* [Income](https://income.web3treasuries.org/)
+* [Funding](https://funding.web3treasuries.org/)
